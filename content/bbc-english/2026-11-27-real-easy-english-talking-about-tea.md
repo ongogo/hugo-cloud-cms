@@ -6,7 +6,7 @@ audio_url: "https://downloads.bbc.co.uk/learningenglish/realeasyenglish/261127_R
 level: "A2"
 difficulty: "Easy"
 topic: "Tea, Drinks, Daily Life"
-summary_zh: "本集《轻松英语》聊聊喝茶。Becca 和 Neil 用简单英语讨论茶——英国人喜爱的热饮。Becca 喜欢喝 teabag 浸在杯里、加牛奶和糖的浓茶，还喜欢把饼干（biscuit/bicky）蘸茶里吃（dunk）；Neil 喝黑茶或燕麦奶茶，还喝无咖啡因茶（decaf tea）。两人还聊了草本茶（herbal tea）其实不含茶叶。核心词汇：cuppa、kettle、put the kettle on、dunk、herbal tea / infusion tea。
+summary_zh: "本集《轻松英语》聊聊喝茶。Becca 和 Neil 用简单英语讨论茶——英国人喜爱的热饮。Becca 喜欢喝 teabag 浸在杯里、加牛奶和糖的浓茶，还喜欢把饼干（biscuit/bicky）蘸茶里吃（dunk）；Neil 喝黑茶或燕麦奶茶，还喝无咖啡因茶（decaf tea）。两人还聊了草本茶（herbal tea）其实不含茶叶。核心词汇：cuppa、kettle、put the kettle on、dunk、herbal tea / infusion tea。"
 source_url: "https://www.bbc.co.uk/learningenglish/features/real-easy-english/261127"
 generated_by: "Mini_Teacher (M4)"
 ---
