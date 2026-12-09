@@ -1,4 +1,4 @@
-baseURL = 'https://note.ironnori.cc/'
+baseURL = 'https://note.huicui.ai/'
 languageCode = 'en-us'
 title = 'English Learning Note'
 theme = 'scmp-learner'

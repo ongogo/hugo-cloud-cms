@@ -4,7 +4,7 @@
 - **Repository**: `https://github.com/ongogo/hugo-cloud-cms.git`
 - **Branch**: `main`
 - **Deployment**: GitHub Actions → Cloudflare Pages
-- **Live Site**: https://note.ironnori.cc/
+- **Live Site**: https://note.huicui.ai/
 - **Working Directory**: `/Users/ongogo/Al-Projects/hugo-cloud-cms`
 
 ---
@@ -44,7 +44,7 @@ git push origin main
 ### 6. Verify Deployment
 - **GitHub Actions**: https://github.com/ongogo/hugo-cloud-cms/actions
 - **Cloudflare Pages**: Check build logs in Cloudflare dashboard
-- **Live Site**: https://note.ironnori.cc/ (updates within 2-5 minutes after successful build)
+- **Live Site**: https://note.huicui.ai/ (updates within 2-5 minutes after successful build)
 
 ---
 
@@ -139,7 +139,7 @@ HUGO_VERSION: "latest"
 ```
 
 ### Custom Domain
-- **Primary**: note.ironnori.cc
+- **Primary**: note.huicui.ai
 - **DNS**: CNAME pointing to Cloudflare Pages domain
 
 ---
@@ -190,7 +190,7 @@ For each new BBC Learning English episode:
 - [ ] Write to `content/bbc-english/`
 - [ ] Add, commit, pull --rebase, push
 - [ ] Verify GitHub Actions build passes
-- [ ] Confirm live at https://note.ironnori.cc/
+- [ ] Confirm live at https://note.huicui.ai/
 
 ---
 
